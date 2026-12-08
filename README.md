@@ -1,169 +1,191 @@
+
 # Hi, I'm Sathish A 👋
 
-### Early-Career Software Developer | Full-Stack Development | Generative AI
+### Software Developer | Full-Stack Development | Generative AI
 
-I'm an Electronics and Communication Engineering graduate with hands-on experience in application development, REST API integration, troubleshooting, and building practical software solutions. I'm interested in software engineering, backend development, and Generative AI.
+B.E. Electronics and Communication Engineering graduate from Anna University, interested in building practical software applications, web platforms, and AI-powered solutions.
 
-\<p align="center">
-&#x20; \<a href="[https://komarev.com/ghpvc/?username=Sathish120804](https://komarev.com/ghpvc/?username=Sathish120804)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Sathish120804&label=PROFILE+VIEWS&color=grey&style=flat-square](https://komarev.com/ghpvc/?username=Sathish120804\&label=PROFILE+VIEWS\&color=grey\&style=flat-square)" alt="Profile Views">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Sathish120804](https://github.com/Sathish120804)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-PROFILE-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/sathish-a-3204aa27b/](https://www.linkedin.com/in/sathish-a-3204aa27b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://knowaboutsathish.vercel.app/](https://knowaboutsathish.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-VISIT-6C5CE7?style=flat-square&logo=google-chrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-VISIT-6C5CE7?style=flat-square\&logo=google-chrome\&logoColor=white)" alt="Portfolio">
-&#x20; \</a>
-&#x20; \<a href="mailto\:sathisharunachalam1208\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email">
-&#x20; \</a>
-&#x20; \<a href="[https://buymeacoffee.com/sathisharue](https://buymeacoffee.com/sathisharue)">
-&#x20;   \<img src="[https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-SUPPORT-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black](https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-SUPPORT-FFDD00?style=flat-square\&logo=buymeacoffee\&logoColor=black)" alt="Buy Me a Coffee">
-&#x20; \</a>
-\</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=Sathish120804&label=PROFILE+VIEWS&color=blue&style=flat-square)](https://github.com/Sathish120804)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Sathish120804)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sathish-a-3204aa27b/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C5CE7?style=flat-square)](https://knowaboutsathish.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail)](mailto:sathisharunachalam1208@gmail.com)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/sathisharue)
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.E. Electronics and Communication Engineering graduate — Anna University.
-- 💻 Interested in software development and building real-world applications.
-- ⚙️ Experienced in application development, REST API integration, and troubleshooting.
+- 🎓 B.E. Electronics and Communication Engineering — Anna University.
+- 💻 Interested in software development and full-stack application development.
+- ⚙️ Experience with application development, REST API integration, and troubleshooting.
 - 🤖 Exploring Generative AI, LLMs, RAG, and Prompt Engineering.
-- 🧠 Interested in problem-solving, backend development, and application architecture.
-- 🔍 Learning and improving through hands-on projects and continuous development.
+- 🧠 Interested in backend development, problem-solving, and building useful digital products.
+- 🌱 Continuously learning through independent projects and practical development.
 - 🏆 Best Outgoing Student — 2022–2026 Batch.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" alt="C#">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-\</p>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Frontend Development
+**Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" alt="Bootstrap">
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React">
-&#x20; \<img src="[https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" alt="Redux">
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-### Backend Development
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt=".NET">
-&#x20; \<img src="[https://img.shields.io/badge/ASP.NET%20CORE-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20CORE-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="ASP.NET Core">
-&#x20; \<img src="[https://img.shields.io/badge/ENTITY%20FRAMEWORK%20CORE-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ENTITY%20FRAMEWORK%20CORE-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Entity Framework Core">
-&#x20; \<img src="[https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="LINQ">
-&#x20; \<img src="[https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="REST APIs">
-\</p>
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-### Database
+**Database**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/SQL%20SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20SERVER-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="SQL Server">
-\</p>
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-### Generative AI & Prompt Engineering
+**Generative AI & Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE%20AI-412991?style=for-the-badge](https://img.shields.io/badge/GENERATIVE%20AI-412991?style=for-the-badge)" alt="Generative AI">
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-000000?style=for-the-badge](https://img.shields.io/badge/LLMs-000000?style=for-the-badge)" alt="LLMs">
-&#x20; \<img src="[https://img.shields.io/badge/RAG-00897B?style=for-the-badge](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)" alt="RAG">
-&#x20; \<img src="[https://img.shields.io/badge/PROMPT%20ENGINEERING-6C5CE7?style=for-the-badge](https://img.shields.io/badge/PROMPT%20ENGINEERING-6C5CE7?style=for-the-badge)" alt="Prompt Engineering">
-&#x20; \<img src="[https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" alt="Hugging Face">
-&#x20; \<img src="[https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge)" alt="Ollama">
-\</p>
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-000000?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
 
-**Concepts:** Zero-shot Prompting, Few-shot Prompting, Chain-of-Thought Prompting, Retrieval-Augmented Generation, Text Embeddings, Vector Databases, Semantic Search, Tool Calling, Function Calling, and LLM API Integration.
+**AI Concepts:** Prompt Engineering, Zero-shot Prompting, Few-shot Prompting, Chain-of-Thought Prompting, Retrieval-Augmented Generation, Text Embeddings, Vector Databases, Semantic Search, Tool Calling, Function Calling, and LLM API Integration.
 
-### Machine Learning
+**Tools & Practices**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn">
-&#x20; \<img src="[https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" alt="TensorFlow">
-&#x20; \<img src="[https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/KERAS-D00000?style=for-the-badge\&logo=keras\&logoColor=white)" alt="Keras">
-&#x20; \<img src="[https://img.shields.io/badge/MEDIAPIPE-0097A7?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/MEDIAPIPE-0097A7?style=for-the-badge\&logo=google\&logoColor=white)" alt="MediaPipe">
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### Development Tools & Practices
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/GIT-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \<img src="[https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman">
-&#x20; \<img src="[https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code">
-\</p>
-
-**Practices:** Object-Oriented Programming, Dependency Injection, Repository Pattern, Software Development Life Cycle, API Integration, Debugging, and Troubleshooting.
+Object-Oriented Programming, Dependency Injection, Repository Pattern, SDLC, API Integration, Debugging, and Troubleshooting.
 
 ---
 
 ## 💼 Experience
 
 ### Flutter Application Development Intern
-
 **Vish Gyana Technology Solutions — Chennai**
 
 `July 2025 – August 2025`
 
 - Integrated REST APIs for real-time data communication.
 - Worked with backend data exchange within application workflows.
-- Followed software development practices across development, testing, and deployment.
+- Followed SDLC practices across development, testing, and deployment.
 - Debugged and resolved application issues.
 - Collaborated with the team to deliver reliable software.
 
 ### Mobile App Development Intern
-
 **CodSoft — Remote**
 
 `August 2024 – September 2024`
 
 - Built application prototypes using state management concepts.
 - Performed debugging and troubleshooting.
-- Improved software development and analytical problem-solving skills.
+- Strengthened software development and analytical problem-solving skills.
 
 ---
 
-## 💻 Featured Projects
+## 💻 Projects & Products
 
-### 1. ML-Based Healthcare Assistance System for Quadriplegia Patients
+### 1. Manage Your Gym — Gym CRM & Management SaaS
+
+**Category:** Independent Product Development / Freelance Project
+
+A gym management platform designed to help gym owners manage their business operations through a centralized dashboard.
+
+**Key modules and planned capabilities:**
+- Gym member and membership management.
+- Attendance tracking and check-in management.
+- Payment collection and pending dues tracking.
+- Revenue and expense management.
+- Dashboard analytics and business reports.
+- Staff management and role-based access.
+- Membership expiry reminders and notifications.
+- SaaS subscription and free-trial management.
+
+**Focus:** Building a practical management solution for gyms and fitness businesses.
+
+🔗 **[Explore Manage Your Gym](https://github.com/Sathish120804/manage-your-gym)**
+
+---
+
+### 2. Product We Use Daily — Free Online PDF Toolkit
+
+An independently developed web platform providing free online PDF utilities for everyday document tasks.
+
+**Features:**
+- PDF editing and organization.
+- PDF merging and splitting.
+- PDF compression and conversion.
+- PDF protection and document utilities.
+- Browser-based, privacy-focused file processing.
+- No account registration required.
+
+**Technology focus:** Web Development, JavaScript, Browser APIs, and PDF Processing.
+
+🔗 **[Visit Product We Use Daily](https://product-we-use-daily.vercel.app/)**
+
+---
+
+### 3. Meenakshi Traders — Business Website
+
+A business website developed for an agricultural products and cattle-feed business.
+
+**Project focus:**
+- Business website and online presence.
+- Product and business information presentation.
+- Responsive website experience.
+- Clear navigation and customer-facing information.
+
+🔗 **[Visit Meenakshi Traders](https://meenakshi-traders.vercel.app/)**
+
+---
+
+### 4. ML-Based Healthcare Assistance System for Quadriplegia Patients
 
 A healthcare assistance system designed to support quadriplegia patients through gesture-based interaction and remote monitoring.
 
-**Technologies:** `Flutter` `Python` `Machine Learning` `REST APIs` `Render`
+**Technologies:** Flutter, Python, Machine Learning, REST APIs, Render.
 
-- Integrated REST APIs between mobile application and backend services.
+- Integrated REST APIs between the mobile application and backend services.
 - Deployed backend services using Render.
 - Enabled caregiver notifications and remote patient monitoring.
 - Evaluated Logistic Regression, Decision Tree, Random Forest, and SVM models for gesture classification.
-- Research paper submitted to the Turkish Journal of Electrical Engineering and Computer Sciences; currently under review, as stated in my CV.
+- Research paper under review, as stated in my CV.
 
-🔗 [View Project on GitHub](https://github.com/Sathish120804/healthcaresystem-for-quadriplegia-patients)
+🔗 **[View Healthcare Project](https://github.com/Sathish120804/healthcaresystem-for-quadriplegia-patients)**
 
-### 2. NEWZAPP — News Application
+---
 
-A Flutter-based news application that retrieves real-time news content through REST APIs.
+### 5. NEWZAPP — News Application
 
-**Technologies:** `Flutter` `Dart` `REST APIs` `SQLite`
+A Flutter-based news application integrating REST APIs for real-time content retrieval.
 
-- Integrated REST APIs for real-time news retrieval.
-- Implemented local data persistence.
-- Applied state management concepts.
-- Supported offline data access and smooth navigation.
+**Technologies:** Flutter, Dart, REST APIs, SQLite.
 
-🔗 [View Project on GitHub](https://github.com/Sathish120804/Localstorage-using-sqlite-in-flutter)
+- Real-time news retrieval.
+- Local data persistence.
+- State management.
+- Offline data access and smooth navigation.
+
+🔗 **[View NEWZAPP Project](https://github.com/Sathish120804/Localstorage-using-sqlite-in-flutter)**
 
 ---
 
@@ -171,7 +193,7 @@ A Flutter-based news application that retrieves real-time news content through R
 
 **Bachelor of Engineering — Electronics and Communication Engineering**
 
-Government College of Engineering, Srirangam
+Government College of Engineering, Srirangam  
 Anna University | 2022–2026
 
 **Percentage:** 79.5%
@@ -189,27 +211,33 @@ Anna University | 2022–2026
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sathish120804&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Sathish120804\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sathish120804&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sathish120804\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages">
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sathish120804&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Sathish120804&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sathish120804\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak">
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sathish120804&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Sathish120804&theme=tokyonight&hide_border=true)
 
 ---
 
 ## ☕ Support My Work
 
-If you find my projects useful or would like to support my learning and development journey, you can buy me a coffee!
+If you find my projects useful, consider supporting my independent development journey.
 
-\<p align="center">   \<a href="[https://buymeacoffee.com/sathisharue](https://buymeacoffee.com/sathisharue)">     \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" height="50" alt="Buy Me a Coffee">   \</a> \</p>
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/sathisharue)
+
+Your support helps me maintain existing projects and build more useful tools.
 
 ---
 
 ## 📫 Let's Connect
 
-\<p align="center">   \<a href="mailto\:sathisharunachalam1208\@gmail.com">Email\</a> •   \<a href="[https://www.linkedin.com/in/sathish-a-3204aa27b/](https://www.linkedin.com/in/sathish-a-3204aa27b/)">LinkedIn\</a> •   \<a href="[https://github.com/Sathish120804](https://github.com/Sathish120804)">GitHub\</a> •   \<a href="[https://knowaboutsathish.vercel.app/](https://knowaboutsathish.vercel.app/)">Portfolio\</a> •   \<a href="[https://leetcode.com/u/sathisharunachalam1208/](https://leetcode.com/u/sathisharunachalam1208/)">LeetCode\</a> •   \<a href="[https://buymeacoffee.com/sathisharue](https://buymeacoffee.com/sathisharue)">Buy Me a Coffee\</a> \</p>
+- **Email:** [sathisharunachalam1208@gmail.com](mailto:sathisharunachalam1208@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sathish-a-3204aa27b/)
+- **GitHub:** [Sathish120804](https://github.com/Sathish120804)
+- **Portfolio:** [knowaboutsathish.vercel.app](https://knowaboutsathish.vercel.app/)
+- **LeetCode:** [View Profile](https://leetcode.com/u/sathisharunachalam1208/)
+- **Buy Me a Coffee:** [Support my work](https://buymeacoffee.com/sathisharue)
 
-\<p align="center">   \<i>Building, learning, and improving one project at a time. 🚀\</i> \</p>
+---
+
+*Building practical products, learning continuously, and turning ideas into software. 🚀*
